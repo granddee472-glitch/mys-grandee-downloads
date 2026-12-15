@@ -28,7 +28,7 @@ Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Ak
 - **Cutting sheets** show the garment and how many pieces to make.
 - **Windows:** clicking the icon again brings the open app forward. It no longer opens a second copy.
 - **Find a setting** in Settings, also in Roman Urdu: darzi, naap, tankhwah, raseed.
-- The shop server is set to make an encrypted backup every night by itself.
+- The shop server makes an encrypted backup every night by itself and keeps a copy in the owner's Google Drive.
 
 ## User manuals (Roman Urdu)
 
@@ -60,6 +60,6 @@ On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-G
 
 - These apps are **not** in Google Play or the Microsoft Store.
 - **Not tested with real hardware:** USB barcode scanners, label printers, Bluetooth and network printers, the cash drawer, the phone's camera scanner.
-- The nightly backup is kept on the shop server. Copy a backup to another place as well (Settings, Backup and Restore).
+- The encrypted nightly backup is kept on the shop server and in the owner's private Google Drive. It runs even when the shop computer is off.
 - The owner sets up each device once (Sync, Set up this device) before it can work without internet.
 - Customer credit (Udhaar Khata) is not part of the app.
