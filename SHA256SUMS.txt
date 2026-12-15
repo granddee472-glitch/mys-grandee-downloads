@@ -1,0 +1,2 @@
+79e46e9bb5c705cd16b98870ce0e9bc0eef7c0776e18774f7f42f2d6a160e77d  MYs-GRANDEE-Windows-Setup-1.0.0-build3.exe
+58f4994bee812786d6f171da3d95ab41d4cb340f9dfc6fd74aadfc24877d320e  MYs-GRANDEE-Android-1.0.0-build3.apk
