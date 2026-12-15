@@ -2,14 +2,18 @@
 
 Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Aki Mor. Phone and WhatsApp: 0348 6176044.
 
-**Version 1.0.0 (build 6), 16 December 2026.** You need an account from the shop owner to sign in.
+**Version 1.0.0 (build 7), 16 December 2026.** You need an account from the shop owner to sign in.
 
 | Platform | Download | Size |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe)** | 21 MB |
-| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build6.apk)** | 87 MB |
+| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe)** | 22 MB |
+| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build7.apk)** | 91 MB |
 
-## What is new in build 6
+## What is new in build 7
+
+- **Signed out everywhere, at once.** When a password is changed or an account is signed out elsewhere, every other device that is online now goes to the sign-in page with its next background sync. Before, it waited for the next tap. Records waiting to upload stay on the device.
+
+## What came in build 6
 
 - **Forgot password? by email.** Enter your email, type the 6-digit code, choose a new password. Set it up once in Settings, My Account, Recovery email. **The email part starts working when the shop switches email on at its server.** Until then use a paper recovery code (Settings, My Account, Recovery codes) or ask the owner.
 - Illustrated training in Roman Urdu: quick start, a 26-lesson course, every setting and button, and a daily checklist.
@@ -36,10 +40,10 @@ Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Ak
 
 | File | SHA-256 |
 |---|---|
-| `MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe` | `a3ee48d4766a76235ad6402145f1d7dae0a2f1ed2dc70086ea0dd36119b90d15` |
-| `MYs-GRANDEE-Android-1.0.0-build6.apk` | `e5a27b3641d2df142f6c15512da8ee7773cb9b4fd81eccdf0aa357aaf40c4f2a` |
+| `MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe` | `450f81aaf6602ff88bf204534964a4003d27186df66a56a2c6f34fec8cfc6050` |
+| `MYs-GRANDEE-Android-1.0.0-build7.apk` | `b842ea2647cb1838e137a580070affeea102adda1b509a2241daf3bd155bca1e` |
 
-On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe`. The result must be the same as above.
+On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe`. The result must be the same as above.
 
 ## Install or update on Windows
 
