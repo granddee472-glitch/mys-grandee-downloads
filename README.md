@@ -2,14 +2,19 @@
 
 Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Aki Mor. Phone and WhatsApp: 0348 6176044.
 
-**Version 1.0.0 (build 5), 15 December 2026.** You need an account from the shop owner to sign in.
+**Version 1.0.0 (build 6), 16 December 2026.** You need an account from the shop owner to sign in.
 
 | Platform | Download | Size |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build5.exe)** | 22 MB |
-| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build5.apk)** | 91 MB |
+| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe)** | 21 MB |
+| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build6.apk)** | 87 MB |
 
-## What is new since build 3
+## What is new in build 6
+
+- **Forgot password? by email.** Enter your email, type the 6-digit code, choose a new password. Set it up once in Settings, My Account, Recovery email. **The email part starts working when the shop switches email on at its server.** Until then use a paper recovery code (Settings, My Account, Recovery codes) or ask the owner.
+- Illustrated training in Roman Urdu: quick start, a 26-lesson course, every setting and button, and a daily checklist.
+
+## What came in builds 4 and 5
 
 - **You stay signed in.** WhatsApp, a call, the Home button or closing the app no longer signs you out. The app asks for your PIN or password after 4 hours without use (3 hours can be chosen: Settings, Stay signed in).
 - **Tailor commission on one page:** Settings, Tailor commission. A usual rate for each suit, a rate for a garment, and each tailor's own rate.
@@ -23,16 +28,18 @@ Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Ak
 
 ## User manuals (Roman Urdu)
 
-[Owner](manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf) · [Cashier](manuals/2-MYs-GRANDEE-Cashier-Manual.pdf) · [Tailor and workshop](manuals/3-MYs-GRANDEE-Darzi-Workshop-Manual.pdf)
+**Start here:** [Quick Start](manuals/0-START-HERE-Quick-Start.pdf) · [Training course, 26 lessons](manuals/5-Training-Course-26-Sabaq.pdf)
+
+[Owner](manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf) · [Cashier](manuals/2-MYs-GRANDEE-Cashier-Manual.pdf) · [Tailor and workshop](manuals/3-MYs-GRANDEE-Darzi-Workshop-Manual.pdf) · [Every setting and button](manuals/6-Har-Setting-aur-Button.pdf) · [Daily checklist and problems](manuals/7-Rozana-Checklist-aur-Hal.pdf)
 
 ## Check the file (recommended)
 
 | File | SHA-256 |
 |---|---|
-| `MYs-GRANDEE-Windows-Setup-1.0.0-build5.exe` | `c7c305493b8a63c7f3691395993ee1999977bbb2f4ea893a30bf8f7c91b11278` |
-| `MYs-GRANDEE-Android-1.0.0-build5.apk` | `7f7019ad982a8b4212c3894a98b14f822de1f7f873f758717983695a8d441260` |
+| `MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe` | `a3ee48d4766a76235ad6402145f1d7dae0a2f1ed2dc70086ea0dd36119b90d15` |
+| `MYs-GRANDEE-Android-1.0.0-build6.apk` | `e5a27b3641d2df142f6c15512da8ee7773cb9b4fd81eccdf0aa357aaf40c4f2a` |
 
-On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build5.exe`. The result must be the same as above.
+On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe`. The result must be the same as above.
 
 ## Install or update on Windows
 
@@ -52,4 +59,3 @@ On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-G
 - The nightly backup is kept on the shop server. Copy a backup to another place as well (Settings, Backup and Restore).
 - The owner sets up each device once (Sync, Set up this device) before it can work without internet.
 - Customer credit (Udhaar Khata) is not part of the app.
-- The earlier build 3 files are still in this folder. Use build 5.
