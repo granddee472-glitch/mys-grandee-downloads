@@ -1,3 +1,5 @@
+ed190981e31c3ade27caee43cf513775acc94b4fbd5ce701da75e2a35f2d16ea  MYs-GRANDEE-Android-1.0.0-build9.apk
+84ce749a172d570fb3daabc42b5b1386d2ca6b174c1d68fbc681fecfb4d7e1e2  MYs-GRANDEE-Windows-Setup-1.0.0-build9.exe
 1bdba0803122446087ea01a75a8c4cd0edc4ab3aab59f8fbb13849fb3dfc0200  MYs-GRANDEE-Android-1.0.0-build8.apk
 95a401afd8dcb9fa40f45a747487a35f17e17ebff8bb01117e97518ce40387fa  MYs-GRANDEE-Windows-Setup-1.0.0-build8.exe
 b842ea2647cb1838e137a580070affeea102adda1b509a2241daf3bd155bca1e  MYs-GRANDEE-Android-1.0.0-build7.apk
@@ -8,10 +10,11 @@ a3ee48d4766a76235ad6402145f1d7dae0a2f1ed2dc70086ea0dd36119b90d15  MYs-GRANDEE-Wi
 c7c305493b8a63c7f3691395993ee1999977bbb2f4ea893a30bf8f7c91b11278  MYs-GRANDEE-Windows-Setup-1.0.0-build5.exe
 58f4994bee812786d6f171da3d95ab41d4cb340f9dfc6fd74aadfc24877d320e  MYs-GRANDEE-Android-1.0.0-build3.apk
 79e46e9bb5c705cd16b98870ce0e9bc0eef7c0776e18774f7f42f2d6a160e77d  MYs-GRANDEE-Windows-Setup-1.0.0-build3.exe
-f3bdaba91ccc98274d5c1b91add22832d79b62d85e5791ba6197510f131285f8  manuals/0-START-HERE-Quick-Start.pdf
-cf517e922a33ab44f687dc570299bfa40caf820215f06589ee772d41e71b8145  manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf
-294c57adf3b8c94d3fb308d39ede322da99b3136b0f1271e8a2f47d0af64714e  manuals/2-MYs-GRANDEE-Cashier-Manual.pdf
-710326b108e65da9886a5f138e2212e799f3e75d8e9efd2a5cbae811c4fd1b0e  manuals/3-MYs-GRANDEE-Darzi-Workshop-Manual.pdf
-622f3869235ff5abcaa8d1583989fa2e22cb6ed0d999d27fe31533b7154d7095  manuals/5-Training-Course-26-Sabaq.pdf
-0151b63c63c7a1d729c9ce38b466c1d734288830f94f1037e79a79483e07343f  manuals/6-Har-Setting-aur-Button.pdf
-2d0ac2ee922c4932c53c5b687246a2ed0f75896e31fed1c2b4e078a95ac7cd98  manuals/7-Rozana-Checklist-aur-Hal.pdf
+a9704b41ea322a986bdd608288d056c4a477ead4c3c586a8843757ee8ef3a023  manuals/0-START-HERE-Quick-Start.pdf
+74bd9733cb8a0aed9b0f96e04b5ba09c970201689cb3fe202d2df0e80ad1100c  manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf
+de40a5a474e913e44df55b2952e7a8d77efbc44eb65058dc76feb4bcd3ba115d  manuals/2-MYs-GRANDEE-Cashier-Manual.pdf
+7660e4bb99cd9453721a6a5d52da9ff7a78ee1c037e1f39642998c5121ebe5c1  manuals/3-MYs-GRANDEE-Darzi-Workshop-Manual.pdf
+3a2345c4af5cbf6ccfe406a0529be8ec5938359a48925682545dfe7454ff9ced  manuals/5-Training-Course-26-Sabaq.pdf
+5ca6a99cca5ca56d7c76ecb960e57885687757edc709ab7dc36f047a8754e6d5  manuals/6-Har-Setting-aur-Button.pdf
+664b07896e8debdff5f782e2551625aea8d8e7c1bc73a0fcb5247fc05cc4f1f4  manuals/7-Rozana-Checklist-aur-Hal.pdf
+e899c74ab6cdf80700f8db92d64f0afd42ede71b3bb7947b28694f7f9ba3589e  manuals/8-Password-Delete-aur-Suit-Banana.pdf
