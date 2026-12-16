@@ -2,21 +2,28 @@
 
 Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Aki Mor. Phone and WhatsApp: 0348 6176044.
 
-**Version 1.0.0 (build 9), 16 December 2026.** You need an account from the shop owner to sign in.
+**Version 1.0.0 (build 10), 17 December 2026.** You need an account from the shop owner to sign in.
 
 | Platform | Download | Size |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build9.exe)** | 22 MB |
-| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build9.apk)** | 92 MB |
+| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build10.exe)** | 22 MB |
+| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build10.apk)** | 92 MB |
 
-## What is new in build 9
+## What is new in build 10
+
+- **Tailor steps without the internet.** Start cutting, start stitching, start finishing and ready for checking are saved on the phone or computer, stay there when the app is closed, and are sent once when the internet is back.
+- **Ask to put a record away without the internet.** It leaves the list at once. The shop server checks the work of every device and answers: accepted, or not accepted with the reason. The answers are on the Sync page.
+- **Still only with the internet:** deleting for good, making suits, using or returning fabric, and checking finished pieces into the stock. The app now says why.
+- Permission to work offline is renewed as soon as a device connects after a change of people or permissions.
+
+**Update every device to build 10.** Build 9 keeps working, but cannot save these two things without the internet.
+
+## What came in build 9
 
 - **Forgot password? needs only your sign-in email.** The code goes to the email you sign in with, and to no other address. Confirm that email once: the app asks after you sign in. If you cannot open that inbox, change the email in Settings, My Account.
 - **Delete or put away** customers, measurements, articles, categories, measurement questions and garment forms. The app first shows where the record is used. Something with history is put away and can be used again. Only the owner can delete for good.
 - **Make suits from shop fabric:** Workshop or Stockroom, Ready-made production, Make suits. Choose the fabric, the number of suits, the tailors, the commission and the price on one page. The overview shows work in hand, finished suits, sales, tailor pay and profit.
 - **Unused fabric and waste:** fabric that comes back returns to the same roll at the same cost.
-
-**Update every device to build 9.** Build 8 keeps working, but its old recovery email page asks you to update.
 
 ## What came in builds 7 and 8
 
@@ -50,10 +57,10 @@ Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Ak
 
 | File | SHA-256 |
 |---|---|
-| `MYs-GRANDEE-Windows-Setup-1.0.0-build9.exe` | `84ce749a172d570fb3daabc42b5b1386d2ca6b174c1d68fbc681fecfb4d7e1e2` |
-| `MYs-GRANDEE-Android-1.0.0-build9.apk` | `ed190981e31c3ade27caee43cf513775acc94b4fbd5ce701da75e2a35f2d16ea` |
+| `MYs-GRANDEE-Windows-Setup-1.0.0-build10.exe` | `2697cbbb01e34c6338f28bd3b342afcfe503d1b5ad72fb7d3aaa9ef1ca74277c` |
+| `MYs-GRANDEE-Android-1.0.0-build10.apk` | `1f39c80b2223dc82ce4fe3f367997a38b3661c053d2f6cbe926d5575f5c2c883` |
 
-On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build9.exe`. The result must be the same as above.
+On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build10.exe`. The result must be the same as above.
 
 ## Install or update on Windows
 
