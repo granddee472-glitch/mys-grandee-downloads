@@ -2,20 +2,24 @@
 
 Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Aki Mor. Phone and WhatsApp: 0348 6176044.
 
-**Version 1.0.0 (build 7), 16 December 2026.** You need an account from the shop owner to sign in.
+**Version 1.0.0 (build 8), 16 December 2026.** You need an account from the shop owner to sign in.
 
 | Platform | Download | Size |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe)** | 22 MB |
-| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build7.apk)** | 91 MB |
+| **Windows 10/11 (64-bit)** | **[Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build8.exe)** | 22 MB |
+| **Android 7.0 or newer** | **[Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build8.apk)** | 92 MB |
 
-## What is new in build 7
+## What is new in build 8
+
+- **Your limits without the internet** has its own line in Settings (owner). Find a setting now also finds it by limit, had, discount or riayat.
+
+## What came in build 7
 
 - **Signed out everywhere, at once.** When a password is changed or an account is signed out elsewhere, every other device that is online now goes to the sign-in page with its next background sync. Before, it waited for the next tap. Records waiting to upload stay on the device.
 
 ## What came in build 6
 
-- **Forgot password? by email.** Enter your email, type the 6-digit code, choose a new password. Set it up once in Settings, My Account, Recovery email. **The email part starts working when the shop switches email on at its server.** Until then use a paper recovery code (Settings, My Account, Recovery codes) or ask the owner.
+- **Forgot password? by email.** Enter your email, type the 6-digit code, choose a new password. Set it up once in Settings, My Account, Recovery email. Codes are sent by the shop's own Gmail.
 - Illustrated training in Roman Urdu: quick start, a 26-lesson course, every setting and button, and a daily checklist.
 
 ## What came in builds 4 and 5
@@ -40,10 +44,10 @@ Shop management for **MYs GRANDEE, Fabrics & Stitching**, Bhikhi Sharif, near Ak
 
 | File | SHA-256 |
 |---|---|
-| `MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe` | `450f81aaf6602ff88bf204534964a4003d27186df66a56a2c6f34fec8cfc6050` |
-| `MYs-GRANDEE-Android-1.0.0-build7.apk` | `b842ea2647cb1838e137a580070affeea102adda1b509a2241daf3bd155bca1e` |
+| `MYs-GRANDEE-Windows-Setup-1.0.0-build8.exe` | `95a401afd8dcb9fa40f45a747487a35f17e17ebff8bb01117e97518ce40387fa` |
+| `MYs-GRANDEE-Android-1.0.0-build8.apk` | `1bdba0803122446087ea01a75a8c4cd0edc4ab3aab59f8fbb13849fb3dfc0200` |
 
-On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe`. The result must be the same as above.
+On Windows, open PowerShell in the download folder and run `Get-FileHash .\MYs-GRANDEE-Windows-Setup-1.0.0-build8.exe`. The result must be the same as above.
 
 ## Install or update on Windows
 
