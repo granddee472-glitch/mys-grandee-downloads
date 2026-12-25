@@ -1,47 +1,52 @@
-Written for: MYs GRANDEE shop owner and staff
-
 # MYs GRANDEE downloads
 
-## Version 1.0.0, Build 11
+## Version 1.0.0, Build 12
 
 | Device | Installer | Size |
 |---|---|---|
-| Windows 10/11, 64-bit | [Windows setup](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build11.exe) | 22.4 MB |
-| Android 7 or later | [Android APK](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build11.apk) | 93.0 MB |
+| Windows 10 or 11, 64-bit | **Build 12 follows.** A PC that already has MYs GRANDEE keeps working with Build 11 | |
+| Android 7 or later | [Android app](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build12.apk) | 95.4 MB |
 
-## Before updating
+## Before you update
 
-Save all drafts and let Sync finish on each device. Pause if there is pending work, a conflict, an unfamiliar account or an unexpected address. Never clear the database, uninstall the app or reset an offline PIN to fix an update. Do not share sign-in details with support.
+1. Open the app with internet, open the Sync page and press **Sync now**. The line "Waiting to send" has to say "0 records".
+2. Close the app completely.
+3. **Never uninstall the app and never clear its data.** Your records on this device would be gone.
 
-Compare the downloaded file's SHA-256 with [the complete checksum list](SHA256SUMS.txt) and the release receipt supplied by your maintainer. On Windows open PowerShell in the download folder and run the command for your file.
+If something is waiting and doesn't go away, stop and ask the owner first.
 
-~~~powershell
-Get-FileHash -Algorithm SHA256 .\MYs-GRANDEE-Windows-Setup-1.0.0-build11.exe
-Get-FileHash -Algorithm SHA256 .\MYs-GRANDEE-Android-1.0.0-build11.apk
-~~~
+## Windows
+
+The new Windows Setup follows. Until then, please don't install MYs GRANDEE on a new PC: the Setup of Build 11 may not open there.
+
+## Android
+
+1. Open the downloaded file. Android offers an **update**. All records stay.
+2. If Android wants to remove the old app first, or says that the signature doesn't fit, stop and ask the owner.
+
+After this update there is no way back to Build 11 on a phone.
+
+## Is it the right file?
 
 | File | SHA-256 |
 |---|---|
-| Windows | bf3915e3b8bf89ab2add9011c1cedb39b54e05039adc308152aae0ab5956b044 |
-| Android | 5898149a4b08aa4d07f6744dd2ed0025d0cc9876c62c37ea2666ac73508074ba |
+| Android | `5502c45873c6b87fde1d853f17a974abe200a90f3e867ba65f276656d67abe78` |
 
-## Update in place
+The numbers of all files are in [the complete list](SHA256SUMS.txt).
 
-**Windows.** Close MYs GRANDEE normally and open the verified setup file as the same Windows user. The installer does not have publisher signing. Leave Windows protection enabled. If Windows blocks installation or the file hash differs, stop and contact the maintainer.
+## What is new
 
-**Android.** Open the verified APK. For an existing installation, Android should offer an update. If it requests removal of the existing app, refuses its signature or shows an unexpected application, stop. Keep device protections enabled.
+- **Exchange of goods and suits.** Press **Exchange** on the Counter or on the Orders page. The app works out the difference and makes one receipt for both sides. It needs internet. Stitched suits, damaged goods and money back need the owner.
+- **Returned goods** are asked for their condition. Damaged goods no longer go back on sale.
+- **Removing wrong or old orders.** Only the owner can do it: with a preview of money and stock, the owner's password and a checked safety copy. Removed orders can be brought back in the Recovery Center.
+- **Kept advances** have their own line in Accounts and in Profit and loss. Decide about the money before you remove a booking: an advance that the shop keeps can't be paid back later with a button.
+- **Printing is safer.** A receipt that the printer doesn't take is taken back, so nothing comes out by itself later. Print from the app, not from a saved PDF.
+- **Computers without a security chip** can print as long as they have internet. "Settings, Check this computer" shows what a computer can do.
+- **Clearer messages** on the Sync page, for tailors and for cashiers.
 
-**Owner check.** Reopen while online, check the business name, verify the app version, confirm the correct users and check Sync. Check stored printer settings before sending a receipt. If a previous print may still be queued, inspect it before trying again. Use the training shop for practice.
+## Guides in Roman Urdu
 
-## What changed
-
-- Offline sign-in now checks access again when you enter a PIN. If your name is missing, contact the owner.
-- Open Stockroom, then Categories. Place an existing category under Men's or Women's or add a child category. Check the full path when two categories have the same name.
-- In Settings, open Backup & Restore Center as the owner. A selective backup leaves originals in place. Review its dates, scope, required links and destination. A device copy includes only locally available records. Check the verified status before relying on a cloud copy.
-- Use complete recovery with the maintainer for disaster recovery or missing financial and inventory postings. Never replace newer records from an older copy. Historical archiving is a separate operation with its own eligibility and verification steps.
-- Check the selected printer and receipt preview. The WhatsApp message is a draft for you to review before sending.
-
-## Illustrated Roman Urdu guides
+They were written for Build 11. The new pages of Build 12 are not in them yet.
 
 - [START HERE Quick Start](manuals/0-START-HERE-Quick-Start.pdf)
 - [MYs GRANDEE Malik Owner Manual](manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf)
@@ -51,3 +56,7 @@ Get-FileHash -Algorithm SHA256 .\MYs-GRANDEE-Android-1.0.0-build11.apk
 - [Har Setting aur Button](manuals/6-Har-Setting-aur-Button.pdf)
 - [Rozana Checklist aur Hal](manuals/7-Rozana-Checklist-aur-Hal.pdf)
 - [Password Delete aur Suit Banana](manuals/8-Password-Delete-aur-Suit-Banana.pdf)
+
+## Earlier version
+
+[Windows Build 11](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build11.exe) and [Android Build 11](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build11.apk) stay here. Don't install the Android file over Build 12.
