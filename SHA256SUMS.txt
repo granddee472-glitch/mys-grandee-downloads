@@ -9,13 +9,14 @@ b842ea2647cb1838e137a580070affeea102adda1b509a2241daf3bd155bca1e  MYs-GRANDEE-An
 ed190981e31c3ade27caee43cf513775acc94b4fbd5ce701da75e2a35f2d16ea  MYs-GRANDEE-Android-1.0.0-build9.apk
 2697cbbb01e34c6338f28bd3b342afcfe503d1b5ad72fb7d3aaa9ef1ca74277c  MYs-GRANDEE-Windows-Setup-1.0.0-build10.exe
 bf3915e3b8bf89ab2add9011c1cedb39b54e05039adc308152aae0ab5956b044  MYs-GRANDEE-Windows-Setup-1.0.0-build11.exe
+2d566d37bf7c98bba23d70e166f0fc3adbe48ebdfa2a1d2aef183f51480b89cd  MYs-GRANDEE-Windows-Setup-1.0.0-build12.exe
 79e46e9bb5c705cd16b98870ce0e9bc0eef7c0776e18774f7f42f2d6a160e77d  MYs-GRANDEE-Windows-Setup-1.0.0-build3.exe
 c7c305493b8a63c7f3691395993ee1999977bbb2f4ea893a30bf8f7c91b11278  MYs-GRANDEE-Windows-Setup-1.0.0-build5.exe
 a3ee48d4766a76235ad6402145f1d7dae0a2f1ed2dc70086ea0dd36119b90d15  MYs-GRANDEE-Windows-Setup-1.0.0-build6.exe
 450f81aaf6602ff88bf204534964a4003d27186df66a56a2c6f34fec8cfc6050  MYs-GRANDEE-Windows-Setup-1.0.0-build7.exe
 95a401afd8dcb9fa40f45a747487a35f17e17ebff8bb01117e97518ce40387fa  MYs-GRANDEE-Windows-Setup-1.0.0-build8.exe
 84ce749a172d570fb3daabc42b5b1386d2ca6b174c1d68fbc681fecfb4d7e1e2  MYs-GRANDEE-Windows-Setup-1.0.0-build9.exe
-f611c355df8bd170dbe88978f4b366ddf9f81ea2c8612a098b6384ea82a40472  README.md
+20d78cf46852e82d7f9d1d660f1350afa4f15be6673173b8c6a70becc6873ca5  README.md
 b751be3b818647ad0d686167e4752f14873934b018c00d204a8d0c472343233c  manuals/0-START-HERE-Quick-Start.pdf
 b197a9bd0d5a8cde97e7500209335a872add5895fea191f87ddc7389ad785370  manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf
 3f50e144b4d2f9e7bda366979ec8860114b0b104a8ca8f7ce0019b8baff6e00c  manuals/2-MYs-GRANDEE-Cashier-Manual.pdf

@@ -2,10 +2,13 @@
 
 ## Version 1.0.0, Build 12
 
-| Device | Installer | Size |
-|---|---|---|
-| Windows 10 or 11, 64-bit | **Build 12 follows.** A PC that already has MYs GRANDEE keeps working with Build 11 | |
-| Android 7 or later | [Android app](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build12.apk) | 95.4 MB |
+### ⬇ [Download for Windows](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build12.exe)
+
+For Windows 10 or 11, 64-bit. 22.9 MB. How to install it: [Windows](#windows)
+
+### ⬇ [Download for Android](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build12.apk)
+
+For Android 7 or later. 95.4 MB. How to install it: [Android](#android)
 
 ## Before you update
 
@@ -17,7 +20,21 @@ If something is waiting and doesn't go away, stop and ask the owner first.
 
 ## Windows
 
-The new Windows Setup follows. Until then, please don't install MYs GRANDEE on a new PC: the Setup of Build 11 may not open there.
+1. Open the downloaded file with a double-click.
+2. Windows may show a blue box "Windows protected your PC", because the Setup has no paid publisher certificate. Check the number below, then press **More info** and **Run anyway**.
+3. A window "Install MYs GRANDEE" opens. Press **Install** and wait until it says that it is finished. An earlier version is updated, and all records stay.
+4. If something goes wrong, press **Open log folder** in the same window and send the newest file to the owner. It contains no passwords and no customer data.
+
+**If the window doesn't open**, one of these is stopping it. Never switch off the antivirus or another protection.
+
+| The PC says | What to do |
+|---|---|
+| "The app you're trying to install isn't a Microsoft-verified app", and there is no "Install anyway" | This PC takes apps only from the Microsoft Store. Ask the owner; it is one Windows setting |
+| The antivirus "needs a closer look" or sent the file to its lab | Leave it alone and wait for its answer, normally a few hours. When it says that the file is safe, open the Setup again |
+| "Windows cannot access the specified device, path, or file" | Usually the antivirus is still checking the file. Wait as well |
+| The file is called harmful, or something else | Stop, take a photo and send it to the owner |
+
+The antivirus may do the same once more when the installed app starts for the first time. Wait for its answer again, then open MYs GRANDEE from the desktop. Don't uninstall anything.
 
 ## Android
 
@@ -30,7 +47,14 @@ After this update there is no way back to Build 11 on a phone.
 
 | File | SHA-256 |
 |---|---|
+| Windows | `2d566d37bf7c98bba23d70e166f0fc3adbe48ebdfa2a1d2aef183f51480b89cd` |
 | Android | `5502c45873c6b87fde1d853f17a974abe200a90f3e867ba65f276656d67abe78` |
+
+On Windows, open PowerShell and run this line. The long number has to be the same as above.
+
+~~~powershell
+Get-FileHash "$HOME\Downloads\MYs-GRANDEE-Windows-Setup-1.0.0-build12.exe"
+~~~
 
 The numbers of all files are in [the complete list](SHA256SUMS.txt).
 
@@ -38,6 +62,7 @@ The numbers of all files are in [the complete list](SHA256SUMS.txt).
 
 - **Exchange of goods and suits.** Press **Exchange** on the Counter or on the Orders page. The app works out the difference and makes one receipt for both sides. It needs internet. Stitched suits, damaged goods and money back need the owner.
 - **Returned goods** are asked for their condition. Damaged goods no longer go back on sale.
+- **New Windows Setup.** It shows its window at once, says what it is doing, needs no scripts and writes a report if something fails.
 - **Removing wrong or old orders.** Only the owner can do it: with a preview of money and stock, the owner's password and a checked safety copy. Removed orders can be brought back in the Recovery Center.
 - **Kept advances** have their own line in Accounts and in Profit and loss. Decide about the money before you remove a booking: an advance that the shop keeps can't be paid back later with a button.
 - **Printing is safer.** A receipt that the printer doesn't take is taken back, so nothing comes out by itself later. Print from the app, not from a saved PDF.
@@ -60,4 +85,4 @@ All of them are for Build 12. New: Exchange, removing a wrong order and the new 
 
 ## Earlier version
 
-[Windows Build 11](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build11.exe) and [Android Build 11](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build11.apk) stay here. Don't install the Android file over Build 12.
+[Windows Build 11](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Windows-Setup-1.0.0-build11.exe) and [Android Build 11](https://github.com/granddee472-glitch/mys-grandee-downloads/raw/main/MYs-GRANDEE-Android-1.0.0-build11.apk) stay here. Don't install them over Build 12.
