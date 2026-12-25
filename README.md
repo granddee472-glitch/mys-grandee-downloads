@@ -46,8 +46,9 @@ The numbers of all files are in [the complete list](SHA256SUMS.txt).
 
 ## Guides in Roman Urdu
 
-They were written for Build 11. The new pages of Build 12 are not in them yet.
+All of them are for Build 12. New: Exchange, removing a wrong order and the new Setup, step by step.
 
+- [Build 12 Kya Naya Hai](manuals/9-Build-12-Kya-Naya-Hai.pdf)
 - [START HERE Quick Start](manuals/0-START-HERE-Quick-Start.pdf)
 - [MYs GRANDEE Malik Owner Manual](manuals/1-MYs-GRANDEE-Malik-Owner-Manual.pdf)
 - [MYs GRANDEE Cashier Manual](manuals/2-MYs-GRANDEE-Cashier-Manual.pdf)
