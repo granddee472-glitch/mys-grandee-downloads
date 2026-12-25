@@ -20,10 +20,11 @@ If something is waiting and doesn't go away, stop and ask the owner first.
 
 ## Windows
 
-1. Open the downloaded file with a double-click.
-2. Windows may show a blue box "Windows protected your PC", because the Setup has no paid publisher certificate. Check the number below, then press **More info** and **Run anyway**.
-3. A window "Install MYs GRANDEE" opens. Press **Install** and wait until it says that it is finished. An earlier version is updated, and all records stay.
-4. If something goes wrong, press **Open log folder** in the same window and send the newest file to the owner. It contains no passwords and no customer data.
+1. The browser may hold the download back, because the file is new ("isn't commonly downloaded"). Press **…** next to it, then **Keep**, **Show more** and **Keep anyway**. Until then the file isn't ready in your Downloads folder.
+2. Open the downloaded file with a double-click.
+3. Windows may show a blue box "Windows protected your PC", because the Setup has no paid publisher certificate. Check the number below, then press **More info** and **Run anyway**.
+4. A window "Install MYs GRANDEE" opens. Press **Install** and wait until it says that it is finished. An earlier version is updated, and all records stay.
+5. If something goes wrong, press **Open log folder** in the same window and send the newest file to the owner. It contains no passwords and no customer data.
 
 **If the window doesn't open**, one of these is stopping it. Never switch off the antivirus or another protection.
 
